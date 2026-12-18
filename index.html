@@ -86,6 +86,7 @@ summary{cursor:pointer;padding:12px 18px;font-weight:600;min-height:48px}details
 .kit div{border-top:1px solid var(--line);padding-top:14px}.kit dt{color:var(--soft);font-size:15px}.kit dd{font-weight:600;font-size:17px;margin-top:2px}
 .foot{font-size:14px;color:var(--soft);margin-top:48px;max-width:74ch}
 @media(max-width:800px){.panel,.row,.more,.about{grid-template-columns:minmax(0,1fr)}.meta{grid-template-columns:1fr 1fr}.meta div:last-child{grid-column:1/-1}.kit{grid-template-columns:1fr 1fr}.job ol{grid-template-columns:1fr 1fr}.wf ol{grid-template-columns:minmax(0,1fr);gap:8px}.wf li{display:grid;grid-template-columns:32px minmax(0,1fr);column-gap:12px;align-items:center}.wf li span{grid-row:1/3}.wf li b{margin:0}}
+@media(max-width:900px){#links{gap:4px 16px}#links a[href="#others"],#links a[href="#tools"]{display:none}}
 @media(max-width:560px){.nums,.kit,.job ol{grid-template-columns:minmax(0,1fr)}.two{columns:1}nav a:first-child,nav a[href="#others"]{display:none}nav .in{gap:12px}#links{gap:8px;justify-content:space-between}#links a[href$=tools]{display:none}nav a{font-size:14px}.top>div{flex-basis:200px}.show img:nth-child(n+4){display:none}.panel .shots{overflow-x:auto;scroll-snap-type:x mandatory;margin-right:-20px;padding-right:20px}.panel .shots img{flex:0 0 58%;scroll-snap-align:start}}
 </style>
 </head>
@@ -190,7 +191,7 @@ const MKT='Aligned weekly goals and priorities with Marketing, then shared AI-as
 const P=[
 {id:'cleanzy',co:'apero',name:'Cleanzy',about:'Cleans up duplicate photos, videos, emails and contacts.',icon:'img/cleanzy-icon.jpg',shots:['img/cleanzy-1.jpg','img/cleanzy-2.jpg','img/cleanzy-3.jpg'],url:'https://apps.apple.com/us/app/cleanzy-ai-phone-cleaner/id6745503666',store:'View Cleanzy on the App Store',code:'',c:'#1c4fd0',
  sum:'Designed onboarding and notification scenarios, and tested in-app purchase (IAP) touchpoints.',
- res:[['Up 10–20%','app retention']],wins:['Identified the concept with the best IAP conversion rate (CVR)','Identified the touchpoint with the best conversion rate'],
+ res:[['10% to 20%','app retention rate, doubled']],wins:['Identified the concept with the best IAP conversion rate (CVR)','Identified the touchpoint with the best conversion rate'],
  task:['Researched onboarding with AI and proposed the app’s onboarding flow','Designed the app’s notification scenarios','Authored the SRS, covering feature descriptions, user flows and detailed requirements','Partnered with Design to set the app’s visual direction and evolve it across phases','Worked with Dev and QA to implement the SRS, then validated the result through UAT','Ran A/B tests on IAP touchpoints to find the highest-converting option'],
  tool:['ChatGPT','Claude','Gemini','SRS','A/B testing','UAT'],
  ai:[['Researching and proposing the onboarding flow','ChatGPT, Claude, Gemini','find','Competitor flows and screens, plus user reviews from the stores.','Compares competitors’ onboarding, surfaces what users dislike and need, and proposes several flow options.','Choose the option that fits Cleanzy, refine it and describe the flow in the SRS.','An onboarding flow ready for Design, Dev and QA.']]},
@@ -250,7 +251,7 @@ const MKT='Thống nhất mục tiêu và ưu tiên hàng tuần với Marketing
 const P=[
 {id:'cleanzy',co:'apero',name:'Cleanzy',about:'App dọn ảnh, video, email và danh bạ trùng lặp.',icon:'img/cleanzy-icon.jpg',shots:['img/cleanzy-1.jpg','img/cleanzy-2.jpg','img/cleanzy-3.jpg'],url:'https://apps.apple.com/vn/app/cleanzy-ai-phone-cleaner/id6745503666',store:'Xem Cleanzy trên App Store',code:'',c:'#1c4fd0',
  sum:'Thiết kế onboarding, kịch bản thông báo và thử nghiệm điểm chạm mua hàng trong app (IAP).',
- res:[['Tăng từ 10–20%','retention của app']],wins:['Tìm ra concept có tỷ lệ chuyển đổi (CVR) IAP tốt nhất','Tìm ra touch point có tỷ lệ chuyển đổi tốt nhất'],
+ res:[['Từ 10% lên 20%','retention rate của app, tăng gấp đôi']],wins:['Tìm ra concept có tỷ lệ chuyển đổi (CVR) IAP tốt nhất','Tìm ra touch point có tỷ lệ chuyển đổi tốt nhất'],
  task:['Nghiên cứu onboarding bằng AI và đề xuất flow onboarding cho app','Thiết kế các kịch bản thông báo của app','Viết SRS gồm mô tả tính năng, flow người dùng và yêu cầu chi tiết','Cùng Design định hướng phong cách app và hoàn thiện dần qua các phase','Phối hợp Dev, Test triển khai SRS, sau đó nghiệm thu qua UAT','A/B test các touch point IAP để tìm phương án chuyển đổi cao nhất'],
  tool:['ChatGPT','Claude','Gemini','SRS','A/B test','UAT'],
  ai:[['Nghiên cứu và đề xuất flow onboarding','ChatGPT, Claude, Gemini','find','Flow, màn hình của app đối thủ và review của người dùng trên store.','So sánh onboarding giữa các đối thủ, rút ra điều người dùng chê và cần, đề xuất nhiều phương án flow.','Chọn phương án hợp với Cleanzy, chỉnh lại rồi mô tả flow trong SRS.','Flow onboarding để Design, Dev, Test triển khai.']]},
