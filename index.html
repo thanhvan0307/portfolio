@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bui Thi Thanh Van portfolio</title>
+<meta name="description" content="Bui Thi Thanh Van, Product Owner and Business Analyst for mobile apps. Seven projects, with the AI workflows behind them.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121212);--ink:light-dark(#141414,#f3f3f1);--soft:light-dark(#5c5c5a,#b3b3ae);--tint:light-dark(#f3f3f0,#1e1e1d);--line:light-dark(#dcdcd7,#383836);--blue:light-dark(#1f3fd6,#a9b8ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4,h5,p,ul,ol,dl,dd,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit}a:focus-visible,summary:focus-visible,.shots:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.in{max-width:1160px;margin:auto;padding-inline:max(5vw,16px)}
+.band{padding-block:clamp(56px,8vw,104px)}
+.alt{background:var(--tint)}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.12;font-weight:700;letter-spacing:-.025em;max-width:16em;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,40px);line-height:1.15;font-weight:700;letter-spacing:-.02em}
+h3{font-size:clamp(24px,2.6vw,30px);line-height:1.2;font-weight:700;letter-spacing:-.015em}
+h4{font-size:17px;font-weight:600;line-height:1.4}
+.lead{max-width:62ch;margin-top:16px;font-size:17px;color:var(--soft)}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .in{display:flex;align-items:center;gap:28px;padding-block:4px}
+nav a{flex:none;display:flex;align-items:center;min-height:52px;text-decoration:none;font-size:15px;font-weight:500}
+nav a:first-child{font-weight:700;margin-right:auto}nav a:hover{color:var(--blue)}
+.about{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px clamp(32px,6vw,88px);align-items:start}
+.about h1+p{font-size:clamp(19px,2vw,23px);font-weight:600;line-height:1.35;margin-top:10px}
+.about h1+p+.lead{margin-top:20px}.about .lead+.lead{margin-top:12px}
+.act{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}.act .btn:first-child{background:var(--ink);color:var(--bg)}
+.cv>div{border-top:1px solid var(--line);padding:14px 0}.cv dt{font-size:14px;color:var(--soft)}.cv dd{font-weight:600;line-height:1.45;margin-top:4px}.cv dd span{display:block;font-weight:400;font-size:15px;color:var(--soft)}.cv dd+dd{margin-top:10px}
+.lang{flex:none;display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--bg)}
+.lang button{border:0;background:none;color:var(--soft);font:600 14px/1 "Be Vietnam Pro",system-ui,sans-serif;min-width:44px;min-height:44px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}.lang button:focus-visible{outline:3px solid var(--blue);outline-offset:-3px}
+#links{flex:1;display:flex;align-items:center;gap:4px 28px;overflow-x:auto;scrollbar-width:none}
+.hero{padding-top:clamp(48px,7vw,96px)}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 40px;margin-top:clamp(36px,5vw,60px);border-top:1px solid var(--line);padding-top:24px}
+.nums dt{font-size:15px;color:var(--soft);line-height:1.45}.nums dd{font-size:clamp(26px,3.4vw,40px);font-weight:700;line-height:1.15;letter-spacing:-.02em;margin-bottom:6px}
+.nums div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+.show{background:var(--tint);margin-top:clamp(40px,6vw,72px);overflow:hidden}
+.show .in{display:flex;gap:clamp(10px,2vw,24px);height:clamp(230px,33vw,400px);padding-top:clamp(24px,4vw,48px)}
+.show img{flex:1;width:0;align-self:flex-start;border-radius:14px;box-shadow:0 6px 24px #0002}
+.show img:nth-child(even){margin-top:clamp(12px,2.4vw,32px)}
+.case{padding-top:clamp(40px,5vw,64px);margin-top:clamp(40px,5vw,64px);border-top:1px solid var(--line)}
+.case:first-of-type{border:0;margin-top:0}
+.top{display:flex;flex-wrap:wrap;gap:16px 20px;align-items:center}
+.top>div{flex:1 1 300px}.top p{color:var(--soft);margin-top:2px}
+.ic{display:block;width:68px;flex:none;aspect-ratio:1;border-radius:23%;object-fit:cover;box-shadow:0 0 0 1px #0001}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:8px;border:1.5px solid var(--ink);font-weight:600;font-size:15px;line-height:1.3;text-decoration:none}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.panel{background:var(--tint);border-radius:16px;margin-top:28px;padding:clamp(20px,3.4vw,44px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px 48px;align-items:center}
+.big{font-size:clamp(30px,4vw,46px);font-weight:700;line-height:1.1;letter-spacing:-.025em}
+.big+p{color:var(--soft);margin-top:6px}.panel>div>p+.big{margin-top:26px}
+.wins{margin-top:20px;display:grid;gap:10px}.wins li{padding-left:26px;position:relative;line-height:1.5}
+.wins li::before{content:"";position:absolute;left:3px;top:5px;width:6px;height:11px;border:solid var(--blue);border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+.stat{font-size:14px;color:var(--soft);margin-top:22px;padding-top:14px;border-top:1px solid var(--line)}
+.shots{display:flex;gap:clamp(8px,1.4vw,16px)}.shots img{flex:1;width:0;height:auto;align-self:flex-start;border-radius:12px;box-shadow:0 4px 18px #0002}
+.bars{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 12px;align-items:center;margin-top:20px;font-size:15px}.bars div{display:flex;align-items:center;gap:10px}
+.bars i{flex:none;height:24px;border-radius:4px;background:var(--soft)}.bars div:last-child i{background:var(--blue)}.bars b{font-weight:600;white-space:nowrap}
+.meta{display:grid;grid-template-columns:1fr 1fr 1fr 3fr;gap:16px 32px;margin-top:28px}
+.meta dt{font-size:14px;color:var(--soft)}.meta dd{font-weight:500}
+.row{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:12px 32px;margin-top:36px;padding-top:24px;border-top:1px solid var(--line)}
+.dot li{padding-left:20px;position:relative}.dot li+li{margin-top:6px}.dot li::before{content:"";position:absolute;left:2px;top:.68em;width:6px;height:6px;border-radius:50%;background:var(--blue)}
+.two{columns:2;column-gap:32px}.two li{break-inside:avoid}
+.job+.job{margin-top:26px;padding-top:24px;border-top:1px solid var(--line)}
+.job h5{font-size:17px;font-weight:600;line-height:1.35}.job>p{font-size:14px;color:var(--soft)}
+.job ol{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 22px;margin-top:14px}
+.job li{font-size:15px;line-height:1.5}.job li b{display:flex;align-items:center;gap:8px;font-weight:600;margin-bottom:6px}
+.job svg{width:28px;height:28px;flex:none}.job .on b{color:var(--blue)}
+.more{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px 48px;align-items:center;margin-top:40px;padding-top:40px;border-top:1px solid var(--line)}
+.more figure{background:var(--c);border-radius:14px;padding:clamp(16px,2.4vw,28px)}.more figure>svg{display:block;width:100%;overflow:visible}
+.more .ic{width:56px}.more .top p{font-size:15px}.role{font-weight:500;margin-top:16px}.more .dot{margin-top:10px}.more .stat{border:0;padding:0;margin-top:14px}
+details{grid-column:1/-1;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+summary{cursor:pointer;padding:12px 18px;font-weight:600;min-height:48px}details>div{padding:8px 18px 22px}
+.wf{margin-top:36px;padding-top:28px;border-top:1px solid var(--line)}
+.wf p{color:var(--soft);font-size:15px;margin-top:4px}.wf h3{font-size:22px}.wf p b{color:var(--ink);font-weight:600}.wf p a{color:var(--ink)}
+.wf ol{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:18px}
+.wf li{border:1px solid var(--line);border-radius:10px;padding:14px;font-size:14px;line-height:1.45}
+.wf li b{display:block;font-size:15px;font-weight:600;line-height:1.3;margin:8px 0 4px}
+.wf li span{font-size:13px;font-weight:600;color:var(--soft)}
+.wf .on{background:var(--blue);color:var(--bg);border-color:var(--blue)}.wf .on span{color:inherit}
+.kit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px;margin-top:32px}
+.kit div{border-top:1px solid var(--line);padding-top:14px}.kit dt{color:var(--soft);font-size:15px}.kit dd{font-weight:600;font-size:17px;margin-top:2px}
+.foot{font-size:14px;color:var(--soft);margin-top:48px;max-width:74ch}
+@media(max-width:800px){.panel,.row,.more,.about{grid-template-columns:minmax(0,1fr)}.meta{grid-template-columns:1fr 1fr}.meta div:last-child{grid-column:1/-1}.kit{grid-template-columns:1fr 1fr}.job ol{grid-template-columns:1fr 1fr}.wf ol{grid-template-columns:minmax(0,1fr);gap:8px}.wf li{display:grid;grid-template-columns:32px minmax(0,1fr);column-gap:12px;align-items:center}.wf li span{grid-row:1/3}.wf li b{margin:0}}
+@media(max-width:560px){.nums,.kit,.job ol{grid-template-columns:minmax(0,1fr)}.two{columns:1}nav a:first-child,nav a[href="#others"]{display:none}nav .in{gap:12px}#links{gap:8px;justify-content:space-between}#links a[href$=tools]{display:none}nav a{font-size:14px}.top>div{flex-basis:200px}.show img:nth-child(n+4){display:none}.panel .shots{overflow-x:auto;scroll-snap-type:x mandatory;margin-right:-20px;padding-right:20px}.panel .shots img{flex:0 0 58%;scroll-snap-align:start}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><radialGradient id="xO1" cx=".5" cy=".45" r=".7"><stop offset="0" stop-color="#1c5fd6"/><stop offset=".5" stop-color="#0a1f5c"/><stop offset="1" stop-color="#02040f"/></radialGradient><linearGradient id="xO2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1a5c"/><stop offset="0.35" stop-color="#1f7dff"/><stop offset="0.58" stop-color="#9fe4ff"/><stop offset="0.64" stop-color="#ffb45c"/><stop offset="0.72" stop-color="#14407f"/><stop offset="1" stop-color="#03102e"/></linearGradient><linearGradient id="xO3" x1="0.2" y1="0" x2="0.6" y2="1"><stop offset="0" stop-color="#5b7fb8"/><stop offset="0.4" stop-color="#22406f"/><stop offset="1" stop-color="#0a1737"/></linearGradient><linearGradient id="xO4" x1="0.7" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#f4f9ff"/><stop offset="0.55" stop-color="#a9c6ea"/><stop offset="1" stop-color="#3f6bb0"/></linearGradient><linearGradient id="xO5" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#9fc0ea"/><stop offset="1" stop-color="#f2f8ff"/></linearGradient><linearGradient id="xO6" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d3b86"/><stop offset="1" stop-color="#020817"/></linearGradient><filter id="xB1" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3.2"/></filter><filter id="xB2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1"/></filter><linearGradient id="xV1" x2="1" y2=".9"><stop stop-color="#0a7dff"/><stop offset=".45" stop-color="#3a1fe0"/><stop offset="1" stop-color="#9a08d8"/></linearGradient><linearGradient id="xV2" x2="0.3" y2="1"><stop stop-color="#5ff0ff"/><stop offset="1" stop-color="#1f9dff"/></linearGradient><linearGradient id="xV3" x2="0.3" y2="1"><stop stop-color="#f3a4ff"/><stop offset="1" stop-color="#b45cff"/></linearGradient><linearGradient id="xV4" x2="0.3" y2="1"><stop stop-color="#b75cff"/><stop offset="1" stop-color="#6a16c9"/></linearGradient><linearGradient id="xV5" x2="0.2" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#dfe3fb"/></linearGradient><radialGradient id="xGlow" cx=".5" cy=".4" r=".7"><stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><linearGradient id="xW1" x2="1" y2="1"><stop offset="0" stop-color="#19e3ff"/><stop offset="0.5" stop-color="#3a6bff"/><stop offset="1" stop-color="#1b1380"/></linearGradient><linearGradient id="xW2" x2="0" y2="1"><stop offset="0" stop-color="#ffd34d"/><stop offset="0.5" stop-color="#ff5a7a"/><stop offset="1" stop-color="#7a1fd0"/></linearGradient><linearGradient id="xW3" x2="1" y2="1"><stop offset="0" stop-color="#ff8ad8"/><stop offset="0.5" stop-color="#c22bff"/><stop offset="1" stop-color="#3a0f8a"/></linearGradient><linearGradient id="xMic" x2="1" y2="0"><stop offset="0" stop-color="#8e97a8"/><stop offset="0.28" stop-color="#fff"/><stop offset="0.6" stop-color="#d5dae4"/><stop offset="1" stop-color="#7c8598"/></linearGradient><linearGradient id="xBand" x2="1" y2="0"><stop offset="0" stop-color="#b56a00"/><stop offset="0.3" stop-color="#ffe89a"/><stop offset="1" stop-color="#c47a00"/></linearGradient></defs></svg>
+<nav aria-label="Contents"><div class="in"><div id="links"><a href="#top">Bui Thi Thanh Van</a><a href="#projects">Projects</a><a href="#others">Other projects</a><a href="#ai">AI workflows</a><a href="#tools">Tools</a><a href="#contact">Contact</a></div><div class="lang" role="group" aria-label="Language / Ngôn ngữ"><button type="button" data-l="en" aria-pressed="true" aria-label="English">EN</button><button type="button" data-l="vi" aria-pressed="false" aria-label="Tiếng Việt" lang="vi">VI</button></div></div></nav>
+<div id="page">
+<header class="hero" id="top"><div class="in">
+<div class="about"><div>
+<h1>About me</h1>
+<p>Bui Thi Thanh Van, Product Owner and Business Analyst for mobile apps</p>
+<p class="lead">I have 2 years of experience building mobile apps, taking products from research and requirements through to launch and optimization.</p>
+<p class="lead">At Apero I worked on five apps, using product, user behavior and ads metrics to find opportunities in growth, retention and monetization. At UmaxSoft I managed two apps through to store release. I used AI in all seven projects, from research and documentation to testing.</p>
+<div class="act"><a class="btn" href="mailto:vanbtt.work@gmail.com">vanbtt.work@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/thanh-v%C3%A2n" target="_blank" rel="noopener">LinkedIn</a></div>
+</div>
+<dl class="cv">
+<div><dt>Experience</dt><dd>Project Manager, UmaxSoft<span>Jul 2026 – Dec 2026</span></dd><dd>Product Owner, Apero Technologies Group<span>Jan 2025 – Jun 2026</span></dd></div>
+<div><dt>Education</dt><dd>Bachelor of Management Information Systems<span>National Economics University, GPA 3.76/4.0, 2021 – 2024</span></dd></div>
+<div><dt>Languages</dt><dd>English, IELTS 7.0</dd></div>
+<div><dt>Certifications</dt><dd>Business Analyst for Practitioners<span>Udemy</span></dd><dd>Data Analysis with R Programming<span>Coursera</span></dd><dd>Dive Deeper into GA4 Data and Reports<span>Google Analytics</span></dd></div>
+<div><dt>Based in</dt><dd>Hanoi, Vietnam</dd></div>
+</dl></div>
+<dl class="nums">
+<div><dt>AI Chat daily revenue</dt><dd>4x revenue</dd></div>
+<div><dt>AI Photo retention rate</dt><dd>Up 3–4%</dd></div>
+<div><dt>on Learn Language, from market research to release</dt><dd>End to end</dd></div>
+</dl></div>
+<div class="show"><div class="in"><img src="img/chat-1.jpg" alt="Store image of Chatera"><img src="img/photo-en-1.jpg" alt="Store image of Photo Editor Video Maker Music"><img src="img/cleanzy-1.jpg" alt="Store image of Cleanzy"><img src="img/learn-1.jpg" alt="Store image of Atras"><img src="img/draw-1.jpg" alt="Store image of Draw Music"></div></div>
+</header>
+<main>
+<section class="band" id="projects"><div class="in"><h2>Main projects</h2><div id="main"></div></div></section>
+<section class="band alt" id="others"><div class="in"><h2>Other projects</h2><div id="rest"></div></div></section>
+<section class="band" id="ai"><div class="in"><h2>How I work with AI</h2>
+<p class="lead">AI handles synthesis, first drafts and repetitive work. I prepare the inputs, make the decisions and check the output before it is used.</p><div id="uses"></div></div></section>
+</main>
+<footer class="band alt" id="tools"><div class="in"><h2>Tools</h2>
+<dl class="kit">
+<div><dt>Research</dt><dd>App Store Spy, ChatGPT</dd></div>
+<div><dt>Project management</dt><dd>Jira, Confluence</dd></div>
+<div><dt>Analytics and testing</dt><dd>GA4, AdMob, Firebase Remote Config, Firebase A/B Testing</dd></div>
+<div><dt>Documentation</dt><dd>SRS, PRD, BRD, Excel, Docs</dd></div>
+<div><dt>Flow diagrams</dt><dd>Draw.io</dd></div>
+<div><dt>AI</dt><dd>Claude, ChatGPT, Gemini, Kiro</dd></div>
+</dl>
+<p class="foot">Icons and images for Cleanzy, AI Photo, AI Chat, Learn Language and Draw Music come from their store pages. The Wallpaper and Voice icons and screens are illustrations, not the real products.</p>
+</div></footer>
+<section class="band" id="contact"><div class="in"><h2>Contact</h2><p class="lead">The best way to reach me is by email or LinkedIn.</p><div class="act"><a class="btn" href="mailto:vanbtt.work@gmail.com">vanbtt.work@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/thanh-v%C3%A2n" target="_blank" rel="noopener">LinkedIn</a></div></div></section>
+</div>
+<template id="page-vi">
+<header class="hero" id="top"><div class="in">
+<div class="about"><div>
+<h1>Về tôi</h1>
+<p>Bùi Thị Thanh Vân, Product Owner kiêm Business Analyst cho ứng dụng di động</p>
+<p class="lead">Tôi có 2 năm kinh nghiệm làm ứng dụng di động, theo sản phẩm từ nghiên cứu, xác định yêu cầu đến ra mắt và tối ưu.</p>
+<p class="lead">Ở Apero, tôi làm 5 ứng dụng và dùng số liệu sản phẩm, hành vi người dùng, quảng cáo để tìm cơ hội tăng trưởng, giữ chân người dùng và tăng doanh thu. Ở UmaxSoft, tôi quản lý 2 ứng dụng đến khi phát hành trên store. Tôi dùng AI trong cả 7 dự án, từ nghiên cứu, viết tài liệu đến kiểm thử.</p>
+<div class="act"><a class="btn" href="mailto:vanbtt.work@gmail.com">vanbtt.work@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/thanh-v%C3%A2n" target="_blank" rel="noopener">LinkedIn</a></div>
+</div>
+<dl class="cv">
+<div><dt>Kinh nghiệm</dt><dd>Project Manager, UmaxSoft<span>07/2026 – 12/2026</span></dd><dd>Product Owner, Apero Technologies Group<span>01/2025 – 06/2026</span></dd></div>
+<div><dt>Học vấn</dt><dd>Cử nhân Hệ thống thông tin quản lý<span>Đại học Kinh tế Quốc dân, GPA 3.76/4.0, 2021 – 2024</span></dd></div>
+<div><dt>Ngoại ngữ</dt><dd>Tiếng Anh, IELTS 7.0</dd></div>
+<div><dt>Chứng chỉ</dt><dd>Business Analyst for Practitioners<span>Udemy</span></dd><dd>Data Analysis with R Programming<span>Coursera</span></dd><dd>Dive Deeper into GA4 Data and Reports<span>Google Analytics</span></dd></div>
+<div><dt>Nơi ở</dt><dd>Hà Nội</dd></div>
+</dl></div>
+<dl class="nums">
+<div><dt>doanh thu mỗi ngày của AI Chat</dt><dd>Gấp 4 lần</dd></div>
+<div><dt>retention rate của AI Photo</dt><dd>Tăng 3–4%</dd></div>
+<div><dt>ở Learn Language, từ nghiên cứu thị trường đến phát hành</dt><dd>Trọn quy trình</dd></div>
+</dl></div>
+<div class="show"><div class="in"><img src="img/chat-1.jpg" alt="Ảnh giới thiệu Chatera"><img src="img/photo-1.jpg" alt="Ảnh giới thiệu Photo Editor Video Maker Music"><img src="img/cleanzy-1.jpg" alt="Ảnh giới thiệu Cleanzy"><img src="img/learn-1.jpg" alt="Ảnh giới thiệu Atras"><img src="img/draw-1.jpg" alt="Ảnh giới thiệu Draw Music"></div></div>
+</header>
+<main>
+<section class="band" id="projects"><div class="in"><h2>Dự án chính</h2><div id="main"></div></div></section>
+<section class="band alt" id="others"><div class="in"><h2>Dự án khác</h2><div id="rest"></div></div></section>
+<section class="band" id="ai"><div class="in"><h2>Quy trình tôi làm việc cùng AI</h2>
+<p class="lead">AI làm phần tổng hợp, viết nháp và lặp lại nhiều. Tôi chuẩn bị đầu vào, ra quyết định và kiểm tra trước khi dùng.</p><div id="uses"></div></div></section>
+</main>
+<footer class="band alt" id="tools"><div class="in"><h2>Công cụ</h2>
+<dl class="kit">
+<div><dt>Nghiên cứu</dt><dd>App Store Spy, ChatGPT</dd></div>
+<div><dt>Quản lý dự án</dt><dd>Jira, Confluence</dd></div>
+<div><dt>Đo lường, thử nghiệm</dt><dd>GA4, AdMob, Firebase Remote Config, Firebase A/B Testing</dd></div>
+<div><dt>Tài liệu</dt><dd>SRS, PRD, BRD, Excel, Docs</dd></div>
+<div><dt>Vẽ flow</dt><dd>Draw.io</dd></div>
+<div><dt>AI</dt><dd>Claude, ChatGPT, Gemini, Kiro</dd></div>
+</dl>
+<p class="foot">Icon và ảnh của Cleanzy, AI Photo, AI Chat, Learn Language, Draw Music lấy từ trang store của app. Icon và màn hình của Wallpaper, Voice là hình minh hoạ, không phải sản phẩm thật.</p>
+</div></footer>
+<section class="band" id="contact"><div class="in"><h2>Liên hệ</h2><p class="lead">Cách nhanh nhất để liên hệ với tôi là qua email hoặc LinkedIn.</p><div class="act"><a class="btn" href="mailto:vanbtt.work@gmail.com">vanbtt.work@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/thanh-v%C3%A2n" target="_blank" rel="noopener">LinkedIn</a></div></div></section>
+</template>
+<script>
+{
+// Main case studies (4 at most, strongest first) and other projects. Reorder to match each job description
+const MAIN=['ai-chat','ai-photo','cleanzy','learn-language'],REST=['draw-music','wallpaper','voice'];
+// All project text, once per language. Change both when a fact changes
+const DATA={
+en(){
+const MEET=n=>['Weekly Marketing meeting and task planning','Gemini','mic','Audio recording of the weekly meeting with Marketing.','Transcribes the recording and extracts weekly goals, decisions, action items and owners.','Check figures, names and deadlines, send the notes after the meeting and log the action items in Jira.',`Meeting notes and the weekly ${n} task list in Jira.`];
+const MKT='Aligned weekly goals and priorities with Marketing, then shared AI-assisted meeting notes after each session';
+// Projects. res: [figure, context]; ai: [task, tool, input glyph, input, what AI does, what I do, result]
+// Real images: icon, shots (3), url, store (button text), stat (public figures); without them the drawn I and S are used
+const P=[
+{id:'cleanzy',co:'apero',name:'Cleanzy',about:'Cleans up duplicate photos, videos, emails and contacts.',icon:'img/cleanzy-icon.jpg',shots:['img/cleanzy-1.jpg','img/cleanzy-2.jpg','img/cleanzy-3.jpg'],url:'https://apps.apple.com/us/app/cleanzy-ai-phone-cleaner/id6745503666',store:'View Cleanzy on the App Store',code:'',c:'#1c4fd0',
+ sum:'Designed onboarding and notification scenarios, and tested in-app purchase (IAP) touchpoints.',
+ res:[['Up 10–20%','app retention']],wins:['Identified the concept with the best IAP conversion rate (CVR)','Identified the touchpoint with the best conversion rate'],
+ task:['Researched onboarding with AI and proposed the app’s onboarding flow','Designed the app’s notification scenarios','Authored the SRS, covering feature descriptions, user flows and detailed requirements','Partnered with Design to set the app’s visual direction and evolve it across phases','Worked with Dev and QA to implement the SRS, then validated the result through UAT','Ran A/B tests on IAP touchpoints to find the highest-converting option'],
+ tool:['ChatGPT','Claude','Gemini','SRS','A/B testing','UAT'],
+ ai:[['Researching and proposing the onboarding flow','ChatGPT, Claude, Gemini','find','Competitor flows and screens, plus user reviews from the stores.','Compares competitors’ onboarding, surfaces what users dislike and need, and proposes several flow options.','Choose the option that fits Cleanzy, refine it and describe the flow in the SRS.','An onboarding flow ready for Design, Dev and QA.']]},
+{id:'ai-photo',co:'apero',name:'AI Photo',about:'Edits photos and turns them into videos with AI.',icon:'img/photo-icon.jpg',shots:['img/photo-en-1.jpg','img/photo-en-2.jpg','img/photo-en-3.jpg'],url:'https://play.google.com/store/apps/details?id=videomaker.photoeditor.slideshowmaker.videoeditor&hl=en',stat:'On Google Play: 10M+ downloads, rated 4.6 from 147K reviews (December 2026)',store:'View Photo Editor Video Maker Music on Google Play',code:'',c:'#b8265a',
+ sum:'Delivered the core AI photo features and reworked how the app sends notifications.',
+ res:[['Up 3–4%','retention rate, after holding at benchmark level']],wins:['Daily revenue held steady'],
+ task:['Reworked the notification approach: cut noisy touchpoints and added ones tied to the app flow','Delivered key features: image-to-image (I2I), image-to-video (I2V), notifications and app rating','Coordinated with the AI team to integrate their API service into the app',MKT],
+ tool:['AI API service','I2I','I2V','Gemini','Jira'],
+ ai:[['Bringing AI features into the product','The AI team’s API service','api','The app’s two key features: image-to-image (I2I) and image-to-video (I2V).','Turns users’ photos into new images or videos through the API service.','Work with the AI team to integrate the API service into the app.','I2I and I2V available inside the app.'],
+ MEET('AI Photo')]},
+{id:'ai-chat',co:'apero',name:'AI Chat',about:'AI assistant that answers questions, summarizes documents and creates images.',icon:'img/chat-icon.jpg',shots:['img/chat-1.jpg','img/chat-2.jpg','img/chat-3.jpg'],url:'https://apps.apple.com/us/app/chatera-ai-chatbot-assistant/id6751175193',store:'View Chatera on the App Store',bars:[['Before','1x',25],['After','4x',100]],code:'',c:'#0a4a5c',
+ sum:'Wrote the requirements, coordinated delivery and ran testing to grow the app.',
+ res:[['4x','daily revenue']],
+ task:['Authored the SRS that guided development and testing','Coordinated with Dev and QA to implement the documented requirements','Conducted UAT to verify features against the requirements',MKT],
+ tool:['SRS','UAT','Gemini','Jira'],
+ ai:[MEET('AI Chat')]},
+{id:'wallpaper',co:'apero',name:'Wallpaper',code:'',c:'#12306e',
+ sum:'Found ideas and wrote requirements to expand the app’s content and features.',
+ task:['Used AI research to identify feature ideas that improve app quality','Authored the SRS for new content, improved notifications and new features','Delivered call themes, notifications and templates',MKT],
+ tool:['ChatGPT','Claude','Gemini','SRS','Jira'],
+ ai:[['Finding new feature ideas','ChatGPT, Claude, Gemini','find','Competing wallpaper apps and user reviews from the stores.','Compares competitors’ features, summarizes needs from reviews and proposes ideas to improve the app.','Choose and refine the ideas, then write the SRS for new content, better notifications and new features.','A documented feature list ready for delivery.'],
+ MEET('Wallpaper')]},
+{id:'voice',co:'apero',name:'Voice',code:'',c:'#3b1fc4',
+ sum:'Joined from the build stage and shaped the product’s style.',
+ task:['Documented feature requirements from the app’s build stage','Shaped the product’s style while the app was being built',MKT],
+ tool:['Feature documents','Gemini','Jira'],
+ ai:[MEET('Voice')]},
+{id:'learn-language',co:'umax',name:'Learn Language',res:[['End to end','from market research to store release']],about:'Speaking practice for new languages with an AI tutor.',icon:'img/learn-icon.jpg',shots:['img/learn-1.jpg','img/learn-2.jpg','img/learn-3.jpg'],url:'https://apps.apple.com/us/app/atras-ai-language-learning/id6820002644',store:'View Atras AI Language Learning on the App Store',code:'',c:'#1d2a5c',
+ sum:'Covered the full process, from market research to store release.',
+ task:['Researched the market, users and competitors to define the product','Designed the onboarding flow and app UI','Built the product roadmap and authored the SRS and PRD','Managed the project and tracked progress in Jira','Collaborated with Dev and QA through implementation and conducted UAT','Prepared store metadata and published the app through Google Play Console'],
+ tool:['ChatGPT','Claude','Gemini','Kiro','Jira','SRS','PRD','UAT','Google Play Console'],
+ ai:[['Market research and product definition','ChatGPT, Claude, Gemini','find','Competing language apps: their screens, flows and store reviews.','Compares competitors, summarizes what users dislike and need, and proposes product directions.','Choose the direction, define the product and build the roadmap.','Product direction and roadmap.'],
+ ['Designing the onboarding flow and UI','ChatGPT, Claude, Gemini','idea','The product direction and competitors’ flows.','Proposes several options for the onboarding flow and UI.','Choose an option and refine it to fit the app.','Onboarding flow and app UI.'],
+ ['Writing the SRS and PRD','Kiro','flow','The agreed idea and flows.','Builds the outline and first draft, lists edge cases and error states, and writes acceptance criteria.','Correct the logic and scope, then agree it with the team before handover.','SRS and PRD for Dev, QA and UAT.']]},
+{id:'draw-music',co:'umax',name:'Draw Music',about:'Turns drawings into music.',icon:'img/draw-icon.jpg',shots:['img/draw-1.jpg','img/draw-2.jpg','img/draw-3.jpg'],url:'https://apps.apple.com/us/app/draw-music-doodle-sound/id6842268442',store:'View Draw Music on the App Store',code:'',c:'#0b736a',
+ sum:'Built hands-on with vibe coding, using AI from documentation to testing.',
+ task:['Built the app through vibe coding with Claude','Tested it with AI-written tests and a final check on a real device','Authored the PRD with support from Kiro','Tracked task progress in Jira','Prepared store metadata and published the app through Google Play Console'],
+ tool:['Claude','Kiro','Vibe coding','PRD','Jira','Google Play Console'],
+ ai:[['Writing the PRD','Kiro','idea','The idea of an app that turns drawings into music.','Builds the outline and first draft of the PRD, lists edge cases and writes acceptance criteria.','Review it and correct the logic and scope.','A PRD that feeds the coding step.'],
+ ['Vibe coding the app','Claude','doc','The PRD, split into individual features.','Writes the code for each feature and fixes bugs from feedback.','Run the app, describe bugs for AI to fix and repeat until it works.','A working app that follows the PRD.'],
+ ['Testing before release','Claude','app','The app and the code for each feature.','Writes and runs tests, and reviews the code.','Do a final check on a real device, then prepare the metadata.','A build ready for the store.']]}
+];
+// Shared workflows: [name, purpose, tools, projects, steps [0 = me, 1 = AI, step, detail]]
+const A=[
+['Research and ideation','Understand competitors and users before committing to a flow or feature.','ChatGPT, Claude, Gemini',['cleanzy','wallpaper','learn-language'],[[0,'Gather inputs','Competitor apps, screens and flows'],[1,'Compare competitors','What the apps share and where they differ'],[1,'Summarize reviews','What users dislike and need'],[1,'Propose options','Several flows or ideas to compare'],[0,'Choose and refine','Settle on the option that fits the product']]],
+['Writing the SRS and PRD','Give Dev and QA documents detailed enough to start work.','Kiro',['learn-language','draw-music'],[[0,'Provide inputs','Ideas and agreed flows'],[1,'Write the draft','Outline and first version'],[1,'Find edge cases','Edge cases, error states, missing conditions'],[1,'Write acceptance criteria','The basis for checking each feature'],[0,'Review and sign off','Correct logic and scope before handover']]],
+['Weekly meetings and planning','Capture every decision and give every task an owner.','Gemini',['ai-photo','ai-chat','wallpaper','voice'],[[0,'Record the meeting','Weekly goals with Marketing'],[1,'Transcribe','Full text from the recording'],[1,'Extract the key points','Goals, decisions, action items, owners'],[0,'Check and send','Verify figures, names and deadlines'],[0,'Log in Jira','Create or update tasks']]],
+['Vibe coding and testing','Build a working app from a PRD myself.','Claude',['draw-music'],[[0,'Split the PRD','Hand AI one feature at a time'],[1,'Write code','Follow each part of the PRD'],[0,'Run and report bugs','Describe bugs for AI to fix, repeat until it works'],[1,'Write and run tests','With a code review'],[0,'Test on a real device','Final check before release']]]
+];
+return {P,A};
+},
+vi(){
+const MEET=n=>['Họp hàng tuần với MKT và chia việc','Gemini','mic','File ghi âm buổi họp hàng tuần với MKT.','Chuyển ghi âm thành chữ, tách mục tiêu tuần, quyết định, đầu việc và người phụ trách.','Kiểm tra lại số liệu, tên, deadline, gửi meeting note sau họp và đưa đầu việc lên Jira.',`Meeting note và danh sách task tuần của ${n} trên Jira.`];
+const MKT='Thống nhất mục tiêu và ưu tiên hàng tuần với Marketing, gửi meeting note có AI hỗ trợ sau mỗi buổi họp';
+// Nội dung dự án. res: [số liệu, bối cảnh]; ai: [task, công cụ, hình đầu vào, đầu vào, AI làm, tôi làm, kết quả]
+// Có ảnh thật: icon, shots (3 ảnh), url, store (chữ trên nút), stat (số liệu công khai); không có thì dùng hình vẽ I và S
+const P=[
+{id:'cleanzy',co:'apero',name:'Cleanzy',about:'App dọn ảnh, video, email và danh bạ trùng lặp.',icon:'img/cleanzy-icon.jpg',shots:['img/cleanzy-1.jpg','img/cleanzy-2.jpg','img/cleanzy-3.jpg'],url:'https://apps.apple.com/vn/app/cleanzy-ai-phone-cleaner/id6745503666',store:'Xem Cleanzy trên App Store',code:'',c:'#1c4fd0',
+ sum:'Thiết kế onboarding, kịch bản thông báo và thử nghiệm điểm chạm mua hàng trong app (IAP).',
+ res:[['Tăng từ 10–20%','retention của app']],wins:['Tìm ra concept có tỷ lệ chuyển đổi (CVR) IAP tốt nhất','Tìm ra touch point có tỷ lệ chuyển đổi tốt nhất'],
+ task:['Nghiên cứu onboarding bằng AI và đề xuất flow onboarding cho app','Thiết kế các kịch bản thông báo của app','Viết SRS gồm mô tả tính năng, flow người dùng và yêu cầu chi tiết','Cùng Design định hướng phong cách app và hoàn thiện dần qua các phase','Phối hợp Dev, Test triển khai SRS, sau đó nghiệm thu qua UAT','A/B test các touch point IAP để tìm phương án chuyển đổi cao nhất'],
+ tool:['ChatGPT','Claude','Gemini','SRS','A/B test','UAT'],
+ ai:[['Nghiên cứu và đề xuất flow onboarding','ChatGPT, Claude, Gemini','find','Flow, màn hình của app đối thủ và review của người dùng trên store.','So sánh onboarding giữa các đối thủ, rút ra điều người dùng chê và cần, đề xuất nhiều phương án flow.','Chọn phương án hợp với Cleanzy, chỉnh lại rồi mô tả flow trong SRS.','Flow onboarding để Design, Dev, Test triển khai.']]},
+{id:'ai-photo',co:'apero',name:'AI Photo',about:'App chỉnh sửa ảnh và biến ảnh thành video bằng AI.',icon:'img/photo-icon.jpg',shots:['img/photo-1.jpg','img/photo-2.jpg','img/photo-3.jpg'],url:'https://play.google.com/store/apps/details?id=videomaker.photoeditor.slideshowmaker.videoeditor&hl=vi',stat:'Trên Google Play: hơn 10 triệu lượt tải, 4,6 sao từ 147 nghìn đánh giá (12/2026)',store:'Xem Photo Editor Video Maker Music trên Google Play',code:'',c:'#b8265a',
+ sum:'Triển khai các tính năng ảnh AI chủ lực và làm lại cách app gửi thông báo.',
+ res:[['Tăng 3–4%','retention rate, sau giai đoạn duy trì ở mức benchmark']],wins:['Doanh thu mỗi ngày duy trì ổn định'],
+ task:['Làm lại cách gửi thông báo: giảm điểm chạm gây nhiễu, thêm touch point gắn với flow app','Triển khai các tính năng chính: image-to-image (I2I), image-to-video (I2V), thông báo và đánh giá app','Phối hợp với đội AI để tích hợp API service vào app',MKT],
+ tool:['API service AI','I2I','I2V','Gemini','Jira'],
+ ai:[['Đưa tính năng AI vào sản phẩm','API service của đội AI','api','Hai tính năng chính của app: image-to-image (I2I) và image-to-video (I2V).','Qua API service, biến ảnh của người dùng thành ảnh mới hoặc thành video.','Làm việc với đội AI để tích hợp API service vào app.','I2I và I2V dùng được ngay trong app.'],
+ MEET('AI Photo')]},
+{id:'ai-chat',co:'apero',name:'AI Chat',about:'App trợ lý AI: hỏi đáp, tóm tắt tài liệu và tạo ảnh.',icon:'img/chat-icon.jpg',shots:['img/chat-1.jpg','img/chat-2.jpg','img/chat-3.jpg'],url:'https://apps.apple.com/vn/app/chatera-ai-chatbot-assistant/id6751175193',store:'Xem Chatera trên App Store',bars:[['Trước','1x',25],['Sau','4x',100]],code:'',c:'#0a4a5c',
+ sum:'Viết tài liệu, phối hợp triển khai và kiểm thử để phát triển app.',
+ res:[['Gấp 4 lần','doanh thu mỗi ngày']],
+ task:['Viết SRS làm căn cứ cho phát triển và kiểm thử','Phối hợp Dev, Test triển khai theo đúng tài liệu yêu cầu','Thực hiện UAT để đối chiếu tính năng với yêu cầu',MKT],
+ tool:['SRS','UAT','Gemini','Jira'],
+ ai:[MEET('AI Chat')]},
+{id:'wallpaper',co:'apero',name:'Wallpaper',code:'',c:'#12306e',
+ sum:'Tìm ý tưởng và viết tài liệu để mở rộng nội dung, tính năng của app.',
+ task:['Dùng AI nghiên cứu các ý tưởng tính năng giúp nâng chất lượng app','Viết SRS cho phần thêm content, cải thiện thông báo và tính năng mới','Triển khai call theme, thông báo và template',MKT],
+ tool:['ChatGPT','Claude','Gemini','SRS','Jira'],
+ ai:[['Tìm ý tưởng tính năng mới','ChatGPT, Claude, Gemini','find','App đối thủ cùng dòng wallpaper và review của người dùng trên store.','So sánh tính năng của đối thủ, tổng hợp nhu cầu từ review, đề xuất nhiều ý tưởng nâng chất lượng app.','Chọn và chỉnh lại ý tưởng, rồi viết SRS cho phần thêm content, cải thiện noti và thêm tính năng.','Danh sách tính năng có tài liệu để triển khai.'],
+ MEET('Wallpaper')]},
+{id:'voice',co:'apero',name:'Voice',code:'',c:'#3b1fc4',
+ sum:'Tham gia từ giai đoạn build app, định hình style sản phẩm.',
+ task:['Viết tài liệu yêu cầu tính năng từ giai đoạn build app','Định hình style sản phẩm trong quá trình xây dựng app',MKT],
+ tool:['Tài liệu tính năng','Gemini','Jira'],
+ ai:[MEET('Voice')]},
+{id:'learn-language',co:'umax',name:'Learn Language',res:[['Trọn quy trình','từ nghiên cứu thị trường đến đưa app lên store']],about:'App luyện nói ngoại ngữ cùng gia sư AI.',icon:'img/learn-icon.jpg',shots:['img/learn-1.jpg','img/learn-2.jpg','img/learn-3.jpg'],url:'https://apps.apple.com/vn/app/atras-ai-language-learning/id6820002644',store:'Xem Atras AI Language Learning trên App Store',code:'',c:'#1d2a5c',
+ sum:'Đi trọn quy trình: từ nghiên cứu thị trường đến đưa app lên store.',
+ task:['Nghiên cứu thị trường, người dùng và đối thủ để định hình sản phẩm','Thiết kế flow onboarding và UI app','Xây dựng product roadmap, viết SRS và PRD','Quản lý dự án và theo dõi tiến độ trên Jira','Phối hợp Dev, Test trong quá trình triển khai và thực hiện UAT','Chuẩn bị metadata và phát hành app qua Google Play Console'],
+ tool:['ChatGPT','Claude','Gemini','Kiro','Jira','SRS','PRD','UAT','Google Play Console'],
+ ai:[['Nghiên cứu thị trường, định hình sản phẩm','ChatGPT, Claude, Gemini','find','App học ngoại ngữ của đối thủ, màn hình, flow và review trên store.','So sánh đối thủ, tổng hợp điều người dùng chê và cần, đề xuất các hướng sản phẩm.','Chọn hướng đi, định hình sản phẩm và lên product roadmap.','Định hướng sản phẩm và roadmap.'],
+ ['Thiết kế flow onboarding và UI','ChatGPT, Claude, Gemini','idea','Định hướng sản phẩm và flow của đối thủ.','Đề xuất nhiều phương án cho flow onboarding và UI.','Chọn và chỉnh lại phương án cho phù hợp với app.','Flow onboarding và UI app.'],
+ ['Viết SRS và PRD','Kiro','flow','Ý tưởng và flow đã chốt.','Dựng khung và viết bản nháp, liệt kê trường hợp ngoại lệ và trạng thái lỗi, viết tiêu chí nghiệm thu.','Sửa logic, phạm vi và chốt với team trước khi bàn giao.','SRS, PRD cho Dev, Test và cho bước UAT.']]},
+{id:'draw-music',co:'umax',name:'Draw Music',about:'App biến nét vẽ thành âm nhạc.',icon:'img/draw-icon.jpg',shots:['img/draw-1.jpg','img/draw-2.jpg','img/draw-3.jpg'],url:'https://apps.apple.com/vn/app/draw-music-doodle-sound/id6842268442',store:'Xem Draw Music trên App Store',code:'',c:'#0b736a',
+ sum:'Dự án tôi trực tiếp xây bằng vibe code, dùng AI từ tài liệu đến kiểm thử.',
+ task:['Xây dựng app bằng vibe code với Claude','Kiểm thử bằng test do AI viết và kiểm tra lần cuối trên máy thật','Viết PRD với sự hỗ trợ của Kiro','Theo dõi tiến độ task trên Jira','Chuẩn bị metadata và phát hành app qua Google Play Console'],
+ tool:['Claude','Kiro','Vibe code','PRD','Jira','Google Play Console'],
+ ai:[['Viết PRD','Kiro','idea','Ý tưởng app biến nét vẽ thành âm nhạc.','Dựng khung và viết bản nháp PRD, liệt kê trường hợp ngoại lệ, viết tiêu chí nghiệm thu.','Rà soát, chỉnh lại logic và phạm vi.','PRD làm đầu vào cho bước code.'],
+ ['Vibe code ứng dụng','Claude','doc','PRD được chia nhỏ theo từng tính năng.','Viết code cho từng tính năng và sửa lỗi theo phản hồi.','Chạy thử app, mô tả lỗi cho AI sửa, lặp lại đến khi đạt.','App chạy được theo PRD.'],
+ ['Kiểm thử trước khi phát hành','Claude','app','App và code của từng tính năng.','Viết và chạy test, rà soát code.','Kiểm tra lần cuối trên thiết bị thật, rồi chuẩn bị metadata.','Bản app sẵn sàng đưa lên store.']]}
+];
+// Quy trình chung: [tên, mục đích, công cụ, dự án, các bước [0 = tôi, 1 = AI, tên bước, chi tiết]]
+const A=[
+['Nghiên cứu và tìm ý tưởng','Hiểu đối thủ và người dùng trước khi chốt flow hoặc tính năng.','ChatGPT, Claude, Gemini',['cleanzy','wallpaper','learn-language'],[[0,'Chuẩn bị dữ liệu','App, màn hình và flow của đối thủ'],[1,'So sánh đối thủ','Điểm giống và khác giữa các app'],[1,'Tổng hợp review','Điều người dùng chê và cần'],[1,'Đề xuất phương án','Nhiều flow hoặc ý tưởng để so sánh'],[0,'Chọn và chỉnh lại','Chốt phương án hợp với sản phẩm']]],
+['Viết SRS, PRD','Có tài liệu đủ chi tiết để Dev, Test làm ngay.','Kiro',['learn-language','draw-music'],[[0,'Đưa đầu vào','Ý tưởng, flow đã chốt'],[1,'Viết bản nháp','Dựng khung và nội dung đầu tiên'],[1,'Tìm ngoại lệ','Edge case, trạng thái lỗi, điều kiện còn thiếu'],[1,'Viết tiêu chí nghiệm thu','Căn cứ để kiểm tra tính năng'],[0,'Rà soát và chốt','Sửa logic, phạm vi trước khi bàn giao']]],
+['Họp và chia việc hàng tuần','Không sót quyết định, việc nào cũng có người phụ trách.','Gemini',['ai-photo','ai-chat','wallpaper','voice'],[[0,'Ghi âm buổi họp','Họp mục tiêu tuần với MKT'],[1,'Chuyển thành chữ','Bản ghi lời thoại từ file ghi âm'],[1,'Tách nội dung chính','Mục tiêu, quyết định, đầu việc, người phụ trách'],[0,'Kiểm tra và gửi','Đối chiếu số liệu, tên, deadline'],[0,'Đưa lên Jira','Tạo hoặc cập nhật task']]],
+['Vibe code và kiểm thử','Tự làm ra app chạy được từ PRD.','Claude',['draw-music'],[[0,'Chia nhỏ PRD','Giao từng tính năng cho AI'],[1,'Viết code','Làm theo từng phần của PRD'],[0,'Chạy thử, báo lỗi','Mô tả lỗi để AI sửa, lặp lại đến khi đạt'],[1,'Viết và chạy test','Kèm rà soát code'],[0,'Test trên máy thật','Kiểm tra lần cuối trước khi lên store']]]
+];
+return {P,A};
+}};
+const LABEL={
+en:{nav:['Bui Thi Thanh Van','Projects','Other projects','AI workflows','Tools','Contact'],title:'Bui Thi Thanh Van portfolio',tools:'Tools',projects:'Projects',input:'Input',ai:'What AI does',me:'What I do',i:'Me',result:'Result',img:'store image',role:'Role',team:'Team size',five:'5 people',of5:'team of 5',company:'Company',methods:'Tools and methods',did:'What I did',how:'How I used AI, task by task',more:'Tools and how I used AI',illus:'Icon and screens are illustrations'},
+vi:{nav:['Bùi Thị Thanh Vân','Dự án','Dự án khác','Quy trình AI','Công cụ','Liên hệ'],title:'Portfolio Bùi Thị Thanh Vân',tools:'Công cụ',projects:'Dự án',input:'Đầu vào',ai:'AI làm',me:'Tôi làm',i:'Tôi',result:'Kết quả',img:'ảnh trên store',role:'Vị trí',team:'Team size',five:'5 người',of5:'team 5 người',company:'Công ty',methods:'Công cụ và phương pháp',did:'Phần việc của tôi',how:'Ứng dụng AI trong từng task',more:'Công cụ và cách ứng dụng AI',illus:'Icon và màn hình là hình minh hoạ'}};
+// Drawn icons and scenes for apps without real images
+const st=(c,w,x='')=>`fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${x}`;
+// Wallpaper: a whale leaping out of a phone at night
+const WHALE=`<ellipse cx="28" cy="13" rx="13" ry="8" fill="#ff6a1f" filter="url(#xB1)" opacity=".85"/><ellipse cx="50" cy="48" rx="36" ry="27" fill="#2b8cff" filter="url(#xB1)" opacity=".6"/><path d="M62 12l5-3-1 4 7-5 1 3 8-4M20 40l-5-4 1-4-6-5" fill="none" stroke="#8fdcff" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20.5" cy="8.9" r="0.7" fill="#ff9a3d"/><circle cx="34.6" cy="5.3" r="0.6" fill="#ff6a2a"/><circle cx="20.4" cy="12.5" r="0.5" fill="#ff9a3d"/><circle cx="15.4" cy="17.6" r="0.8" fill="#ff9a3d"/><circle cx="44.1" cy="2.4" r="0.6" fill="#ff9a3d"/><circle cx="25.9" cy="-0" r="0.9" fill="#ff9a3d"/><circle cx="26.5" cy="4.1" r="0.5" fill="#ff6a2a"/><circle cx="16.9" cy="16" r="0.8" fill="#ff9a3d"/><circle cx="13" cy="17.4" r="0.4" fill="#ff9a3d"/><circle cx="26.6" cy="5.3" r="0.3" fill="#ff9a3d"/><circle cx="21.5" cy="-0.4" r="0.8" fill="#ffc46b"/><circle cx="26.1" cy="-1" r="0.4" fill="#ff9a3d"/><circle cx="31.2" cy="1.9" r="0.6" fill="#ff6a2a"/><circle cx="22.9" cy="2.2" r="0.5" fill="#ff6a2a"/><circle cx="38.5" cy="8.3" r="0.5" fill="#ffc46b"/><circle cx="14" cy="14.7" r="0.3" fill="#ff6a2a"/><circle cx="13.6" cy="18.7" r="0.8" fill="#ffc46b"/><circle cx="18.1" cy="6.8" r="0.6" fill="#ffc46b"/><circle cx="20.6" cy="17" r="0.4" fill="#ff6a2a"/><circle cx="29.9" cy="4.7" r="0.7" fill="#ff6a2a"/><circle cx="24.8" cy="-4.3" r="0.5" fill="#ff6a2a"/><circle cx="15.5" cy="2" r="0.3" fill="#ffc46b"/><circle cx="27.9" cy="73.3" r="0.6" fill="#fff"/><circle cx="52.4" cy="24.3" r="0.4" fill="#bfeaff"/><circle cx="78" cy="28.9" r="0.4" fill="#bfeaff"/><circle cx="7.8" cy="31.4" r="0.8" fill="#6fc8ff"/><circle cx="44.7" cy="74.3" r="0.5" fill="#bfeaff"/><circle cx="70.8" cy="39.4" r="0.4" fill="#fff"/><circle cx="40.7" cy="30.6" r="0.8" fill="#fff"/><circle cx="48.6" cy="61.9" r="0.5" fill="#bfeaff"/><circle cx="29.4" cy="28" r="0.3" fill="#6fc8ff"/><circle cx="85.4" cy="33.5" r="0.7" fill="#bfeaff"/><circle cx="83.2" cy="20.7" r="0.8" fill="#6fc8ff"/><circle cx="27.2" cy="63.3" r="0.3" fill="#6fc8ff"/><circle cx="31.6" cy="58.3" r="0.9" fill="#bfeaff"/><circle cx="64.4" cy="68.4" r="0.3" fill="#fff"/><circle cx="19.4" cy="31.3" r="0.9" fill="#6fc8ff"/><circle cx="93.5" cy="52" r="0.6" fill="#fff"/><circle cx="19" cy="10.2" r="0.6" fill="#bfeaff"/><circle cx="81" cy="75.2" r="0.9" fill="#bfeaff"/><circle cx="23.7" cy="48.3" r="0.3" fill="#6fc8ff"/><circle cx="36.2" cy="65.9" r="0.8" fill="#fff"/><circle cx="26.9" cy="42.6" r="0.9" fill="#bfeaff"/><circle cx="70.4" cy="71.9" r="0.3" fill="#6fc8ff"/><circle cx="39" cy="80.2" r="0.3" fill="#bfeaff"/><circle cx="5.2" cy="39.8" r="0.5" fill="#fff"/><circle cx="9.8" cy="36.6" r="0.5" fill="#fff"/><circle cx="18.6" cy="18" r="0.7" fill="#fff"/><path d="M37 33q-8 1-13-1.500Q15 32 8 23.500q8 .5 14 4.500 2-5 13-4.500-3 4-7 5.500 5 2 11 1z" fill="url(#xO3)" stroke="#7db4f0" stroke-width=".5"/><path d="M27 9.500h26.500q4 0 5 3.800l17.500 62q1 4-3.200 4.700l-26 3.500q-4 .5-5-3.300l-18.500-66.500q-1.100-4.200 3.700-4.200z" fill="#4db4ff" stroke="#4db4ff" stroke-width="6" filter="url(#xB1)" opacity=".9"/><path d="M27 9.500h26.500q4 0 5 3.800l17.500 62q1 4-3.200 4.700l-26 3.500q-4 .5-5-3.300l-18.500-66.500q-1.100-4.200 3.700-4.200z" fill="url(#xO2)"/><path d="M40 11l3 7-3 2 6 6-2 3 5 5M30 15l5 5-1 3 5 4M53 14l-3 6 3 2-4 6" fill="none" stroke="#e6f8ff" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M36.500 60q10-5 19-1t17-3M38.500 66q9-4 18-.5t17.500-3M40 72q10-4 18-1t18-3M42 78q9-3 16-1t17-3" fill="none" stroke="#4fa8f0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/><path d="M42 62.500q8-3 13-.5M50 69q7-2 12 0M48 75q5-1.500 9 0" fill="none" stroke="#ffab52" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M27 9.500h26.500q4 0 5 3.800l17.500 62q1 4-3.200 4.700l-26 3.500q-4 .5-5-3.300l-18.500-66.500q-1.100-4.200 3.700-4.200z" fill="none" stroke="#2a5fa8" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M27 9.500h26.500q4 0 5 3.800l17.500 62q1 4-3.200 4.700l-26 3.500q-4 .5-5-3.300l-18.500-66.500q-1.100-4.200 3.700-4.200z" fill="none" stroke="url(#xO5)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M37 54.3L27.1 71.1L39 55.7zM37.3 54.4L28.5 67L38.7 55.6zM37.4 54.4L32.1 61L38.6 55.6zM37.1 53.8L23.9 65.7L38.9 56.2zM37.3 53.7L19.5 65.2L38.7 56.3zM37.7 54.2L25.6 59.3L38.3 55.8zM37.8 54.2L27.6 57.9L38.2 55.8zM37.8 53.7L17.5 57.3L38.2 56.3zM38 53.7L20.9 55L38 56.3zM38.1 53.6L20.8 53.5L37.9 56.4zM38.3 54L20.2 50L37.7 56zM38.3 54.2L20.1 48.5L37.7 55.8zM38.5 54.2L19.3 44.1L37.5 55.8zM38.7 54L20.7 42.7L37.3 56zM38.5 54.4L30.7 48.5L37.5 55.6zM38.6 54.6L26.2 39.7L37.4 55.4z" fill="#d8f3ff"/><path d="M39.2 55.2L30.1 65.7L40.8 56.8zM39.6 55.4L31.8 62.4L40.4 56.6zM39.4 55L28.2 63.1L40.6 57zM39.7 55.1L27.2 60.2L40.3 56.9zM39.9 55.2L27.5 57.4L40.1 56.8zM40 55.2L31.7 56.2L40 56.8zM40.2 55L32.1 54.5L39.8 57zM40.3 55.1L27.3 52.1L39.7 56.9zM40.7 54.8L30.6 50.9L39.3 57.2z" fill="#4db4ff"/><path d="M72 44q9 3 10.500 12 .5 6-2 9.500-7-5-9.500-12-1.500-5 1-9.500z" fill="url(#xO3)" stroke="#8fc4ff" stroke-width=".6"/><path d="M34 51C38 43 44 36 53 30.500 62 24.500 70 19.500 80 16.800 86 15.200 91 15.600 91.500 18.500 92 25 89 34 82.500 42 75 51 63 57.500 51 58 43 58.500 37 56 34 51z" fill="#4db4ff" filter="url(#xB2)" opacity=".9"/><path d="M34 51C38 43 44 36 53 30.500 62 24.500 70 19.500 80 16.800 86 15.200 91 15.600 91.500 18.500 92 25 89 34 82.500 42 75 51 63 57.500 51 58 43 58.500 37 56 34 51z" fill="url(#xO3)"/><path d="M91.300 19.500C80 21.500 70 26 63 33 59 38 55 45 46 57.800 62 59.500 75 51 82.500 42 88.500 34.500 91.500 26.500 91.300 19.500z" fill="url(#xO4)"/><path d="M89.800 22C80 25 71 30 65.500 37 61 43 57 50 51 57.500M89 26C81 28.500 74 33 69 39.500 65 45 61 51 56 57M87.500 30C81 32.500 76 36.500 72 42 68.500 47 65 51.500 61 55.700M85 35C80.500 37 77 40.500 74.500 44.500 72 48 69.500 51 66.500 53.500" fill="none" stroke="#35609f" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/><path d="M91.300 19.300C80 21 70 25.500 62.500 33" fill="none" stroke="#071230" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M42 41.500C51 31.500 66 22 80 17.800q6-1.500 9.500-.7" fill="none" stroke="#a9d6ff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><circle cx="86" cy="18.4" r=".75" fill="#9cc3ee"/><circle cx="82" cy="19.2" r=".75" fill="#9cc3ee"/><circle cx="78" cy="20.4" r=".75" fill="#9cc3ee"/><circle cx="74" cy="22" r=".75" fill="#9cc3ee"/><circle cx="70" cy="24" r=".75" fill="#9cc3ee"/><circle cx="66.5" cy="26.3" r=".75" fill="#9cc3ee"/><circle cx="72" cy="20.9" r=".75" fill="#9cc3ee"/><ellipse cx="60.500" cy="32" rx="2.400" ry="1.700" fill="#050b20" transform="rotate(-30 60.500 32)"/><circle cx="61" cy="31.500" r=".6" fill="#fff"/><path d="M55 40Q50 49 39 54 29 58.500 18 62.500 22 55.500 32 50 42 44 48 38.500q6-2.500 7 1.500z" fill="url(#xO3)" stroke="#9fd0ff" stroke-width=".7"/><path d="M50 42Q42 49 29 55.500" fill="none" stroke="#ffb060" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/><path d="M0 70q8-3 16-.5t16-1 15 5 20 6 15-7 18-1V100H0z" fill="url(#xO6)"/><path d="M44.1 83L25.2 81.9L43.9 85zM44.1 83.4L30.5 81.1L43.9 84.6zM44.2 83.4L35 81.3L43.8 84.6zM44.4 83.1L35.5 80.3L43.6 84.9zM44.4 83.2L31.4 77.3L43.6 84.8zM44.7 82.9L32 76.4L43.3 85.1zM44.5 83.3L32.5 75.6L43.5 84.7zM44.7 83.2L31.3 72.6L43.3 84.8zM45.1 83.1L32.7 71.4L42.9 84.9zM44.8 83.4L35 72.1L43.2 84.6zM44.9 83.5L35.6 70.4L43.1 84.5zM45.3 83.4L38.1 72.2L42.7 84.6zM45.4 83.5L37.4 66.8L42.6 84.5zM45.4 83.6L39.7 70.4L42.6 84.4zM44.7 83.9L42.5 75.4L43.3 84.1z" fill="#e4f7ff"/><path d="M72.8 81.2L73.7 73.2L71.2 80.8zM73.2 81.4L76.6 66L70.8 80.6zM73.1 81.6L76.1 73L70.9 80.4zM73.2 81.8L76.8 73.5L70.8 80.2zM73.1 82L78.4 73.5L70.9 80zM73.1 82L81.4 71.5L70.9 80zM72.6 81.8L79.3 75.6L71.4 80.2zM72.4 81.7L81.7 75L71.6 80.3zM72.3 81.6L86.7 73.8L71.7 80.4zM72.2 81.6L84.1 77L71.8 80.4zM72.2 82L86.7 77.7L71.8 80zM72.2 82.3L91.6 78.4L71.8 79.7zM72 81.8L80.3 81.5L72 80.2zM71.9 81.8L89 82.7L72.1 80.2z" fill="#e4f7ff"/><path d="M56.3 83.6L51 84L55.7 86.4zM56.4 84.4L52.3 82.8L55.6 85.6zM56.9 84.1L51.9 80.8L55.1 85.9zM56.9 84.2L53.9 82.5L55.1 85.8zM57.3 84.4L54.7 81.9L54.7 85.6zM56.7 84.9L55.1 78.1L55.3 85.1zM57.4 85.2L56.5 81.7L54.6 84.8zM57 85.3L57.4 80.5L55 84.7zM56.6 85.4L58.5 81.5L55.4 84.6zM56.5 85.5L59 82L55.5 84.5zM56.5 85.6L58.7 83.1L55.5 84.4zM56.4 86.2L60.2 83.4L55.6 83.8z" fill="#6fc8ff"/><ellipse cx="58" cy="84" rx="22" ry="3" fill="#8fdcff" filter="url(#xB2)"/><path d="M3 76q7-2.500 13 0t12 0M6 84q8-3 15 0t14 0M24 92q9-3 17 0t17 0 17-1M78 86q6-2.500 11 0t9-1M82 77q5-2 9 0t8-1M4 95q6-2 11 0M72 95q8-2.500 14 0t11-1" fill="none" stroke="#2f86e0" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 80q4-1.500 8 0M16 88q5-2 9 0M34 89q5-1.500 9 0M60 91q4-1.500 8 0M86 82q3-1 6 0" fill="none" stroke="#ff9a3d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24.7" cy="70.6" r="0.4" fill="#bfeaff"/><circle cx="20.9" cy="44.5" r="0.3" fill="#fff"/><circle cx="24.5" cy="52.1" r="0.4" fill="#bfeaff"/><circle cx="26.5" cy="71.7" r="0.7" fill="#6fc8ff"/><circle cx="22.8" cy="64.9" r="0.8" fill="#bfeaff"/><circle cx="34.1" cy="49" r="0.4" fill="#fff"/><circle cx="18.5" cy="70.7" r="0.7" fill="#6fc8ff"/><circle cx="23.6" cy="81.9" r="0.9" fill="#fff"/><circle cx="32.6" cy="80.2" r="0.8" fill="#bfeaff"/><circle cx="32.8" cy="69.7" r="0.8" fill="#6fc8ff"/><circle cx="27.3" cy="56.4" r="0.4" fill="#bfeaff"/><circle cx="34.6" cy="73" r="0.4" fill="#fff"/><circle cx="18.8" cy="75.9" r="0.9" fill="#6fc8ff"/><circle cx="31.2" cy="66" r="0.8" fill="#fff"/><circle cx="31.4" cy="65.1" r="0.5" fill="#bfeaff"/><circle cx="22.7" cy="72.4" r="0.4" fill="#fff"/><circle cx="27.6" cy="81.3" r="0.3" fill="#6fc8ff"/><circle cx="35.9" cy="70.5" r="0.4" fill="#fff"/><circle cx="26.7" cy="83.5" r="0.8" fill="#fff"/><circle cx="20.4" cy="54" r="0.8" fill="#bfeaff"/><circle cx="23" cy="49.2" r="0.6" fill="#bfeaff"/><circle cx="23" cy="51.6" r="0.3" fill="#6fc8ff"/><circle cx="28.7" cy="45.9" r="0.7" fill="#6fc8ff"/><circle cx="28.6" cy="75.9" r="0.6" fill="#fff"/><circle cx="85.4" cy="72.8" r="0.8" fill="#6fc8ff"/><circle cx="81.8" cy="75.3" r="0.3" fill="#fff"/><circle cx="85.9" cy="55" r="0.3" fill="#bfeaff"/><circle cx="91" cy="66.3" r="0.7" fill="#6fc8ff"/><circle cx="86.5" cy="57.9" r="0.5" fill="#fff"/><circle cx="86.7" cy="70.6" r="0.6" fill="#6fc8ff"/><circle cx="92.6" cy="65.5" r="0.6" fill="#fff"/><circle cx="82.7" cy="69.7" r="0.7" fill="#fff"/><circle cx="90.8" cy="74.2" r="0.6" fill="#bfeaff"/><circle cx="89.1" cy="49.2" r="0.4" fill="#fff"/><circle cx="90.4" cy="68.1" r="0.3" fill="#fff"/><circle cx="91.5" cy="58.7" r="0.7" fill="#6fc8ff"/><circle cx="84.1" cy="64.2" r="0.3" fill="#bfeaff"/><circle cx="79.8" cy="69.2" r="0.4" fill="#bfeaff"/><circle cx="89.7" cy="57.9" r="0.6" fill="#bfeaff"/><circle cx="90.1" cy="75.2" r="0.6" fill="#bfeaff"/><circle cx="81.9" cy="78.8" r="0.3" fill="#bfeaff"/><circle cx="86" cy="52.7" r="0.9" fill="#bfeaff"/><circle cx="94.9" cy="60.3" r="0.9" fill="#fff"/><circle cx="85.4" cy="64.9" r="0.6" fill="#bfeaff"/>`;
+// Voice: microphone, robot and masked imp, the last two centred on 0,0
+const mic=(a,b)=>`<path d="M50 14.500a15 15 0 0 1 15 15v2.500h-7.500v3H65v3.500h-7.500v3H65V45h-7.500v3H65v6a15 15 0 0 1-30 0v-6h7.500v-3H35v-3.500h7.500v-3H35V35h7.500v-3H35v-2.500a15 15 0 0 1 15-15z" fill="${a}" stroke="${a}" stroke-width="1" stroke-linejoin="round"/><path d="M30 54a20 20 0 0 0 40 0M50 74v12M40 87h20" ${st(b,4.600)}/>`;
+const BOT=`<g transform="rotate(-11)"><path d="M0-10v-5" ${st('#8d4be0',1.600)}/><circle cy="-16.500" r="2.800" fill="url(#xV3)"/><rect x="-14.500" y="-4" width="29" height="8.500" rx="3" fill="url(#xV4)"/><rect x="-12" y="-9.500" width="24" height="19.500" rx="5.500" fill="url(#xV5)"/><rect x="-9.200" y="-6.500" width="18.400" height="13" rx="3.800" fill="#130b52"/><ellipse cx="-4.200" cy="-1.200" rx="1.700" ry="2.400" fill="#5ff0ff"/><ellipse cx="4.200" cy="-1.200" rx="1.700" ry="2.400" fill="#5ff0ff"/><path d="M-2.500 3q2.500 2 5 0" ${st('#5ff0ff',1.200)}/></g>`;
+const IMP=`<path d="M-10-6q-3-5-1-10 2 5 7 6zM10-6q3-5 1-10-2 5-7 6z" fill="#b45cff" stroke="#b45cff" stroke-width="1.500" stroke-linejoin="round"/><circle r="12.300" fill="url(#xV4)"/><path d="M-11-4.500q5-.5 11 2.500 6-3 11-2.500 .5 7.500-5 7.500-3.500 0-6-2.500-2.500 2.500-6 2.500-5.500 0-5-7.500z" fill="#1b0a3f"/><path d="M-8.500-2.300l6.500 3q-2 1.700-4 1.300-2.300-.7-2.500-4.300zM8.500-2.300l-6.500 3q2 1.700 4 1.300 2.300-.7 2.500-4.300z" fill="#fff"/><path d="M-3.500 6.500q3.500 2.500 6.500-.3" ${st('#1b0a3f',1.300)}/>`;
+const I={
+wallpaper:['#0a1f5c','#02040f',`<rect width="100" height="100" fill="url(#xO1)"/>${WHALE}`],
+voice:['#0a7dff','#9a08d8',`<rect width="100" height="100" fill="url(#xV1)"/><g transform="translate(1 2)" opacity=".28">${mic('#12066b','#12066b')}</g>${mic('url(#xV5)','#f1f3ff')}<path d="M25.500 46q-5 8.500-.5 17M18.500 41q-8 13-1 25.500" ${st('url(#xV2)',4)}/><path d="M74.500 43q5 8.500 .5 17M81.500 36q8 13 1 25.500" ${st('url(#xV3)',4)}/><g transform="translate(19.500 25.500)">${BOT}</g><g transform="translate(83 82)">${IMP}</g>`]};
+const $=i=>document.getElementById(i);
+let by,t; // current projects and labels
+let n=0;
+const icon=id=>{const g='g'+n++,[a,b,d]=I[id]||[];return by[id].icon?`<img class="ic" src="${by[id].icon}" alt="">`:`<svg class="ic" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="${g}" x2=".4" y2="1"><stop stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient><clipPath id="${g}c"><rect width="100" height="100" rx="23"/></clipPath></defs><g clip-path="url(#${g}c)"><rect width="100" height="100" fill="url(#${g})"/>${d}</g></svg>`};
+
+// Phone frame 100x200, screen 90x190
+const ph=(x,y,k,rot,bg,d)=>{const c='c'+n++;return `<g transform="translate(${x} ${y}) scale(${k}) rotate(${rot} 50 100)"><rect x="5" y="7" width="100" height="200" rx="16" opacity=".22"/><rect width="100" height="200" rx="16" fill="#140d0a"/><clipPath id="${c}"><rect x="5" y="5" width="90" height="190" rx="12"/></clipPath><g clip-path="url(#${c})"><rect width="100" height="200" fill="${bg}"/>${d}</g><rect x="37" y="9" width="26" height="6" rx="3" fill="#140d0a"/></g>`};
+const R=(x,y,w,h,r,f)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}"/>`;
+const sc=d=>`<svg viewBox="0 0 600 390" aria-hidden="true">${d}</svg>`;
+const hill=(sky,sun,a,b)=>R(0,0,100,200,0,sky)+`<circle cx="64" cy="72" r="17" fill="${sun}"/><path d="M0 122c20-32 34-30 50-10s30 8 50-10v98H0z" fill="${a}"/><path d="M0 152c24-20 40-14 56-2s28 4 44-6v56H0z" fill="${b}"/>`;
+const wave=(x,y,w,c,hs)=>hs.map((h,i)=>`<path d="M${x+i*w} ${y-h/2}v${h}" ${st(c,w*.5)}/>`).join('');
+const S={
+wallpaper:sc(
+ ph(10,70,1.35,-9,'#fff',hill('#ff9d6b','#fff0b8','#a63f8e','#4a1a70'))+
+ ph(455,70,1.35,9,'#fff',hill('#1b1450','#f4ecff','#4b3aa0','#120b38')+[[20,40],[34,66],[80,34],[26,92],[84,100]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="1.800" fill="#fff"/>`).join(''))+
+ `<clipPath id="xOc"><rect x="100" width="400" height="390" rx="28"/></clipPath><g clip-path="url(#xOc)"><g transform="translate(100 -5) scale(4)"><rect width="100" height="100" fill="url(#xO1)"/>${WHALE}</g></g>`),
+voice:sc(
+ wave(22,195,26,'#6fe3ff',[30,70,120,60,160,210,110,50])+wave(412,195,26,'#e7a6ff',[50,130,220,150,80,130,60,28])+
+ ph(212,12,1.78,0,'#150a45',`<circle cx="50" cy="64" r="31" fill="url(#xV1)"/><g transform="translate(22 36) scale(.56)">${mic('#fff','#fff')}</g>${wave(17,114,6,'#8f7bff',[6,14,22,10,26,18,30,12,20,26,8,5])}${R(10,134,37,34,9,'#2b1a78')}${R(53,134,37,34,9,'#2b1a78')}<g transform="translate(28.500 153) scale(.85)">${BOT}</g><g transform="translate(71.500 152) scale(.95)">${IMP}</g>${R(34,176,32,9,4.5,'#1f9dff')}`))};
+
+const G={
+mic:`<rect x="23" y="12" width="14" height="22" rx="7" fill="var(--k)"/><path d="M17 28a13 13 0 0 0 26 0M30 41v7" ${st('var(--k)',3.500)}/>`,
+ai:`<path d="M27 12l5 14 14 5-14 5-5 14-5-14-14-5 14-5z" fill="var(--k)"/><path d="M46 9l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="var(--k)"/>`,
+me:`<circle cx="30" cy="22" r="9" fill="var(--k)"/><path d="M13 48a17 15 0 0 1 34 0z" fill="var(--k)"/>`,
+doc:`<path d="M18 11h17l9 9v29H18z" fill="var(--k)"/><path d="M24 28h14M24 35h14M24 42h9" ${st('var(--m)',2.500)}/>`,
+find:`<circle cx="27" cy="27" r="12" ${st('var(--k)',4)}/><path d="m36 36 11 11" ${st('var(--k)',5)}/>`,
+flow:`<path d="M19 30h11V18h10M30 30v12h10" ${st('var(--k)',3)}/><rect x="9" y="23" width="14" height="14" rx="3" fill="var(--k)"/><rect x="37" y="11" width="14" height="14" rx="3" fill="var(--k)"/><rect x="37" y="35" width="14" height="14" rx="3" fill="var(--k)"/>`,
+api:`<path d="M21 19 10 30l11 11M39 19l11 11-11 11M34 15l-8 30" ${st('var(--k)',4)}/>`,
+app:`<rect x="18" y="9" width="24" height="42" rx="5" fill="var(--k)"/><rect x="22" y="15" width="16" height="27" rx="1.500" fill="var(--m)"/>`,
+idea:`<path d="M30 10a14 14 0 0 0-8 25.500V39h16v-3.500A14 14 0 0 0 30 10z" fill="var(--k)"/><path d="M24 44h12M27 50h6" ${st('var(--k)',3)}/>`,
+check:`<circle cx="30" cy="30" r="19" fill="var(--k)"/><path d="m21 31 6 6 12-13" ${st('var(--m)',4)}/>`};
+const gl=g=>`<svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="30" fill="var(${g=='ai'?'--blue':'--ink'})"/><g style="--k:var(--bg);--m:var(${g=='ai'?'--blue':'--ink'})">${G[g]}</g></svg>`;
+const CO={apero:'Apero',umax:'UmaxSoft'},li=a=>a.map(x=>`<li>${x}</li>`).join('');
+const job=([name,tool,g,...x])=>`<section class="job"><h5>${name}</h5><p>${t.tools}: ${tool}</p><ol>${[[g,t.input],['ai',t.ai],['me',t.me],['check',t.result]].map(([k,h],i)=>`<li${k=='ai'?' class="on"':''}><b>${gl(k)}${h}</b>${x[i]}</li>`).join('')}</ol></section>`;
+const btn=p=>p.url?`<a class="btn" href="${p.url.replace('&','&amp;')}" target="_blank" rel="noopener">${p.store}</a>`:'';
+const shots=p=>`<div class="shots" tabindex="0" role="group" aria-label="${p.name}, ${t.img}">${p.shots.map((x,i)=>`<img src="${x}" alt="${p.name}, ${t.img} ${i+1}">`).join('')}</div>`;
+const top=p=>`<div class="top">${icon(p.id)}<div><h3>${p.name}</h3><p>${p.about||p.sum}</p></div>${btn(p)}</div>`;
+const facts=p=>`<dl class="meta"><div><dt>${t.role}</dt><dd>PO + BA</dd></div><div><dt>${t.team}</dt><dd>${t.five}</dd></div><div><dt>${t.company}</dt><dd>${CO[p.co]}${p.code?`, ${p.code}`:''}</dd></div><div><dt>${t.methods}</dt><dd>${p.tool.join(', ')}</dd></div></dl>`;
+const PAGE={en:$('page').innerHTML,vi:$('page-vi').innerHTML};
+function show(lang){
+  // Keep the reader at the same spot and the same boxes open
+  const at=[...document.querySelectorAll('#page :is(header,section,article)[id]')].filter(e=>e.getBoundingClientRect().top<120).pop(),y=at&&at.getBoundingClientRect().top;
+  const open=[...document.querySelectorAll('#rest details')].map(e=>e.open);
+  const {P,A}=DATA[lang]();
+  t=LABEL[lang];by=Object.fromEntries(P.map(p=>[p.id,p]));n=0;
+  $('page').innerHTML=PAGE[lang];
+  $('main').innerHTML=MAIN.map(i=>by[i]).map(p=>`<article class="case" id="${p.id}">${top(p)}<div class="panel"><div>${(p.res||[]).map(([a,b])=>`<p class="big">${a}</p><p>${b}</p>`).join('')}${p.bars?`<div class="bars">${p.bars.map(([a,b,w])=>`<span>${a}</span><div><i style="width:${w*.5}%"></i><b>${b}</b></div>`).join('')}</div>`:''}${p.wins?`<ul class="wins">${li(p.wins)}</ul>`:''}${p.stat?`<p class="stat">${p.stat}</p>`:''}</div>${shots(p)}</div>${facts(p)}<div class="row"><h4>${t.did}</h4><ul class="dot two">${li(p.task)}</ul></div><div class="row"><h4>${t.how}</h4><div>${p.ai.map(job).join('')}</div></div></article>`).join('');
+  $('rest').innerHTML=REST.map(i=>by[i]).map(p=>`<article class="more" id="${p.id}"><figure style="--c:${p.c}">${p.shots?shots(p):S[p.id]}</figure><div>${top(p)}<p class="role">PO + BA, ${t.of5}, ${CO[p.co]}${p.code?`, ${p.code}`:''}</p><ul class="dot">${li(p.task)}</ul>${p.shots?'':`<p class="stat">${t.illus}</p>`}</div><details${p.id==REST[0]?' open':''}><summary>${t.more}</summary><div>${facts(p)}<div style="margin-top:28px">${p.ai.map(job).join('')}</div></div></details></article>`).join('');
+  $('uses').innerHTML=A.map(([name,why,tool,l,steps])=>`<section class="wf"><h3>${name}</h3><p>${why}</p><p>${t.tools}: <b>${tool}</b>. ${t.projects}: ${l.map(i=>`<a href="#${i}">${by[i].name}</a>`).join(', ')}</p><ol>${steps.map(([ai,h,d])=>`<li${ai?' class="on"':''}><span>${ai?'AI':t.i}</span><b>${h}</b><div>${d}</div></li>`).join('')}</ol></section>`).join('');
+  [...$('links').children].forEach((a,i)=>a.textContent=t.nav[i]);
+  document.documentElement.lang=lang;document.title=t.title;
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l==lang));
+  document.querySelectorAll('#rest details').forEach((e,i)=>{if(i in open)e.open=open[i]});
+  if(at&&scrollY>0)scrollBy(0,$(at.id).getBoundingClientRect().top-y);
+}
+document.querySelector('.lang').addEventListener('click',e=>{
+  const l=e.target.dataset.l;if(!l||l==document.documentElement.lang&&by)return;
+  show(l);try{localStorage.setItem('lang',l)}catch{}
+});
+// #vi or #en at the end of the link picks the language, then the reader's last choice, then English
+const pick=()=>/^#(en|vi)$/.test(location.hash)&&location.hash.slice(1);
+let saved;try{saved=localStorage.getItem('lang')}catch{}
+show(pick()||(saved=='vi'?'vi':'en'));
+addEventListener('hashchange',()=>{const l=pick();if(l)show(l)});
+}
+</script>
+</body>
+</html>
